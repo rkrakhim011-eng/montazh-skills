@@ -35,9 +35,14 @@
 | `motion-graphic` | неоновая графика 16:10 для экрана ноутбука |
 | `red-collage`, `paper-history` | ролики-коллажи голосом за кадром |
 | `cartoon-3d`, `cartoon-3d-short` | 3D-мультики |
+| `red-nurs-titles` | кинетическая типографика вокруг головы (4:3 или 9:16) |
+| `proxima-youtube-glow` | YouTube 16:9 целиком кодом, тёмный стиль со свечением |
+| `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video`, `style-sampling` | видео из HTML (HyperFrames): готовые блоки, медиа, повтор чужого ролика, эпизод в готовом стиле |
+| `shorts` | нарезать Shorts из длинного видео (Remotion; перед работой `npm install` в `shorts/remotion`) |
+| `capcut-effects`, `yt-claude-montage` | эффекты и YouTube-монтаж прямо в проект CapCut — **работают только на ноутбуке с CapCut**, в облаке можно лишь отрисовать графику |
 | `yt-*` | сценарии, названия, описания, план, разбор канала — без монтажа |
 
-**Не вошли:** `capcut-effects` и `yt-claude-montage` (им нужен CapCut на компьютере), `shorts` (730 МБ и настроен под Windows).
+Все скиллы из обоих архивов Нұрсерік (часть 1 и 2) уже здесь.
 
 ## Ограничения
 - Видеокарты в облаке нет — распознавание и рендер медленнее, чем на хорошем ноутбуке.
